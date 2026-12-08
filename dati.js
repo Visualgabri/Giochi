@@ -1,5 +1,11 @@
 const GIOCHI_DATA = [
   {
+    "name": "I_viaggi_di_Federico_Julie_3D.html",
+    "path": "Julie/Italiano/I_viaggi_di_Federico_Julie_3D.html",
+    "category": "Italiano",
+    "updatedAt": 1796751991869
+  },
+  {
     "name": "Che_meraviglia_il_mondo_Julie_3D.html",
     "path": "Julie/Italiano/Che_meraviglia_il_mondo_Julie_3D.html",
     "category": "Italiano",
