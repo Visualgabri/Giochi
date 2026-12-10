@@ -1,5 +1,11 @@
 const GIOCHI_DATA = [
   {
+    "name": "Calcolo_veloce_Julie.html",
+    "path": "Julie/Matematica/Calcolo_veloce_Julie.html",
+    "category": "Matematica",
+    "updatedAt": 1796935734663
+  },
+  {
     "name": "I_viaggi_di_Federico_Julie_3D.html",
     "path": "Julie/Italiano/I_viaggi_di_Federico_Julie_3D.html",
     "category": "Italiano",
